@@ -1,0 +1,16 @@
+root_cause_id,root_cause_name,kb_id,kb_title,selfservice_eligible,typical_actions,primary_group
+RC01,IP address pool exhausted,KB0101,Desktops unregistered: check address pool and VLAN capacity,False,Network Remediation (70%); VDI Restart (20%); Server Restart (10%),Platform Engineering
+RC02,Corrupt user profile,KB0102,Profile container errors: reset a corrupted profile,True,Profile Reset (85%); VDI Restart (15%),Desktop Support L2
+RC03,Desktop agent unregistered,KB0103,Agent not registered: restart services or reinstall the agent,False,VDA Reinstallation (50%); Server Restart (30%); VDI Restart (20%),Platform Engineering
+RC04,GPU driver or vGPU not available,KB0104,GPU not detected: reinstall driver and re-apply vGPU profile,False,Driver Reinstall (75%); Server Restart (15%); VDI Upgrade (10%),Platform Engineering
+RC05,Desktop under-sized for workload,KB0105,"Performance and capacity: right-size CPU, memory and disk",False,VDI Upgrade (85%); Config Change (10%); Guidance Provided (5%),Desktop Support L2
+RC06,Hung or frozen desktop session,KB0106,Black screen or frozen session: restart the desktop,True,VDI Restart (75%); Server Restart (15%); VDA Reinstallation (10%),Desktop Support L1
+RC07,Power policy shuts down machine,KB0107,Always-on desktops: request and apply the power schedule,False,Config Change (90%); VDI Restart (10%),Desktop Support L2
+RC08,Missing access role,KB0108,"Access requests: roles, approvals and group membership",False,IDM Role Assignment (90%); Guidance Provided (10%),Identity & Access
+RC09,Outlook profile or cache problem,KB0109,Outlook issues in the session: repair profile and rebuild cache,True,Outlook Repair (70%); Profile Reset (20%); VDI Restart (10%),Messaging Support
+RC10,Client app cache or settings,KB0110,Workspace client problems: reset settings and refresh apps,True,Workspace Settings Reset (80%); Guidance Provided (20%),Desktop Support L1
+RC11,Policy change or hardening request,KB0111,Group policy requests: approval and rollout process,False,GPO Update (90%); Config Change (10%),Platform Engineering
+RC12,Desktop no longer needed,KB0112,Decommission a desktop and cancel the subscription,True,VDI Deletion (95%); Guidance Provided (5%),Desktop Support L1
+RC13,How-to question,KB0113,Using the virtual desktop: common how-to answers,True,Guidance Provided (95%); Auto-resolved (5%),Desktop Support L1
+RC14,Transient platform blip,KB0114,Brief slowness or disconnects: check monitoring before acting,False,Auto-resolved (90%); VDI Restart (10%),Desktop Support L1
+RC15,Faulty patch regression,KB0115,Problems after patching: identify and roll back the update,False,Patch Rollback (60%); Server Restart (25%); VDA Reinstallation (15%),Platform Engineering

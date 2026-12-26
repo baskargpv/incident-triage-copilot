@@ -1,0 +1,21 @@
+[project]
+name = "incident-triage-copilot"
+version = "0.1.0"
+description = "AI incident triage and root-cause copilot (portfolio prototype, synthetic data)"
+requires-python = ">=3.11"
+dependencies = ["pandas", "numpy", "scikit-learn", "scipy", "pydantic"]
+
+[project.optional-dependencies]
+app = ["streamlit", "plotly", "sentence-transformers", "anthropic"]
+dev = ["pytest", "ruff"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+src = ["src", "tests"]

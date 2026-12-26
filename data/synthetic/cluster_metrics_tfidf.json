@@ -1,0 +1,221 @@
+{
+  "backend": "tfidf",
+  "n_clusters": 15,
+  "n_tickets": 7519,
+  "all_rows_short_and_description": {
+    "ari": 0.8410024905666234,
+    "purity": 0.9175422263598882,
+    "without_vague": {
+      "ari": 0.9091476478057333,
+      "purity": 0.9448244414044688
+    }
+  },
+  "all_rows_short_only": {
+    "ari": 0.17344393913570708,
+    "purity": 0.3910094427450459,
+    "without_vague": {
+      "ari": 0.23025126088312964,
+      "purity": 0.43198054415564674
+    }
+  },
+  "held_out_wordings_short_only": {
+    "split_seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "test_frac": 0.25,
+    "mean": {
+      "ari": 0.262842751571897,
+      "purity": 0.4478055723810731,
+      "mapped_accuracy": 0.24091045136538813,
+      "without_vague": {
+        "ari": 0.3192347683594118,
+        "purity": 0.48652603352877594,
+        "mapped_accuracy": 0.25931847077367665
+      },
+      "test_rows": 2429.6
+    },
+    "runs": [
+      {
+        "ari": 0.3102625269310223,
+        "purity": 0.44277753964852123,
+        "mapped_accuracy": 0.18602657522503216,
+        "without_vague": {
+          "ari": 0.37688167502012604,
+          "purity": 0.4840855106888361,
+          "mapped_accuracy": 0.2004750593824228
+        },
+        "test_rows": 2333
+      },
+      {
+        "ari": 0.2347688380022702,
+        "purity": 0.43523316062176165,
+        "mapped_accuracy": 0.18294141092068553,
+        "without_vague": {
+          "ari": 0.2965378799030835,
+          "purity": 0.4745912505523641,
+          "mapped_accuracy": 0.19796730004418914
+        },
+        "test_rows": 2509
+      },
+      {
+        "ari": 0.32789696098660126,
+        "purity": 0.4678673761768318,
+        "mapped_accuracy": 0.2611543184609087,
+        "without_vague": {
+          "ari": 0.38209037072349017,
+          "purity": 0.5056129321957791,
+          "mapped_accuracy": 0.27705433318365513
+        },
+        "test_rows": 2443
+      },
+      {
+        "ari": 0.17210001848544915,
+        "purity": 0.42615511551155116,
+        "mapped_accuracy": 0.26897689768976896,
+        "without_vague": {
+          "ari": 0.22611307756569698,
+          "purity": 0.46382783882783885,
+          "mapped_accuracy": 0.29212454212454214
+        },
+        "test_rows": 2424
+      },
+      {
+        "ari": 0.269185413454142,
+        "purity": 0.46699466994669947,
+        "mapped_accuracy": 0.30545305453054533,
+        "without_vague": {
+          "ari": 0.31455083858466226,
+          "purity": 0.5045126353790613,
+          "mapped_accuracy": 0.328971119133574
+        },
+        "test_rows": 2439
+      }
+    ]
+  },
+  "causes_all_rows_short_and_description": [
+    {
+      "cause": "RC01",
+      "name": "IP address pool exhausted",
+      "tickets": 499,
+      "share_in_top_cluster": 0.9739478957915831,
+      "cluster_majority_cause": "RC01",
+      "cluster_purity": 1.0
+    },
+    {
+      "cause": "RC02",
+      "name": "Corrupt user profile",
+      "tickets": 592,
+      "share_in_top_cluster": 0.9425675675675675,
+      "cluster_majority_cause": "RC02",
+      "cluster_purity": 1.0
+    },
+    {
+      "cause": "RC03",
+      "name": "Desktop agent unregistered",
+      "tickets": 623,
+      "share_in_top_cluster": 0.9582664526484751,
+      "cluster_majority_cause": "RC03",
+      "cluster_purity": 1.0
+    },
+    {
+      "cause": "RC04",
+      "name": "GPU driver or vGPU not available",
+      "tickets": 354,
+      "share_in_top_cluster": 0.9689265536723164,
+      "cluster_majority_cause": "RC04",
+      "cluster_purity": 1.0
+    },
+    {
+      "cause": "RC05",
+      "name": "Desktop under-sized for workload",
+      "tickets": 507,
+      "share_in_top_cluster": 0.9842209072978304,
+      "cluster_majority_cause": "RC05",
+      "cluster_purity": 1.0
+    },
+    {
+      "cause": "RC06",
+      "name": "Hung or frozen desktop session",
+      "tickets": 860,
+      "share_in_top_cluster": 0.6837209302325581,
+      "cluster_majority_cause": "RC06",
+      "cluster_purity": 0.9767441860465116
+    },
+    {
+      "cause": "RC07",
+      "name": "Power policy shuts down machine",
+      "tickets": 355,
+      "share_in_top_cluster": 0.9830985915492958,
+      "cluster_majority_cause": "RC07",
+      "cluster_purity": 1.0
+    },
+    {
+      "cause": "RC08",
+      "name": "Missing access role",
+      "tickets": 712,
+      "share_in_top_cluster": 0.9817415730337079,
+      "cluster_majority_cause": "RC08",
+      "cluster_purity": 1.0
+    },
+    {
+      "cause": "RC09",
+      "name": "Outlook profile or cache problem",
+      "tickets": 546,
+      "share_in_top_cluster": 0.9560439560439561,
+      "cluster_majority_cause": "RC09",
+      "cluster_purity": 1.0
+    },
+    {
+      "cause": "RC10",
+      "name": "Client app cache or settings",
+      "tickets": 616,
+      "share_in_top_cluster": 0.9772727272727273,
+      "cluster_majority_cause": "RC10",
+      "cluster_purity": 1.0
+    },
+    {
+      "cause": "RC11",
+      "name": "Policy change or hardening request",
+      "tickets": 295,
+      "share_in_top_cluster": 0.9728813559322034,
+      "cluster_majority_cause": "RC11",
+      "cluster_purity": 1.0
+    },
+    {
+      "cause": "RC12",
+      "name": "Desktop no longer needed",
+      "tickets": 368,
+      "share_in_top_cluster": 0.9320652173913043,
+      "cluster_majority_cause": "RC12",
+      "cluster_purity": 1.0
+    },
+    {
+      "cause": "RC13",
+      "name": "How-to question",
+      "tickets": 402,
+      "share_in_top_cluster": 1.0,
+      "cluster_majority_cause": "RC14",
+      "cluster_purity": 0.40177690029615004
+    },
+    {
+      "cause": "RC14",
+      "name": "Transient platform blip",
+      "tickets": 409,
+      "share_in_top_cluster": 0.9951100244498777,
+      "cluster_majority_cause": "RC14",
+      "cluster_purity": 0.40177690029615004
+    },
+    {
+      "cause": "RC15",
+      "name": "Faulty patch regression",
+      "tickets": 381,
+      "share_in_top_cluster": 0.963254593175853,
+      "cluster_majority_cause": "RC15",
+      "cluster_purity": 1.0
+    }
+  ]
+}

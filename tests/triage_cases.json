@@ -1,0 +1,52 @@
+[
+  {
+    "short_description": "Screen stays black after I sign in",
+    "description": "My virtual desktop connects but I only see a black screen and the mouse does nothing.",
+    "expected": "RC06"
+  },
+  {
+    "short_description": "All my documents have disappeared",
+    "description": "Windows signed me in with a temporary profile and my settings are gone.",
+    "expected": "RC02"
+  },
+  {
+    "short_description": "Need permission to use the finance desktop group",
+    "description": "I moved teams and need the role added so the desktop appears for me.",
+    "expected": "RC08"
+  },
+  {
+    "short_description": "Email program hangs when opening",
+    "description": "Outlook freezes on loading the mailbox inside my virtual desktop.",
+    "expected": "RC09"
+  },
+  {
+    "short_description": "3D modelling tool says no graphics card",
+    "description": "The design application closes because it cannot detect a GPU.",
+    "expected": "RC04"
+  },
+  {
+    "short_description": "My machine is far too slow for big data work",
+    "description": "Memory is constantly full and large files take forever to open.",
+    "expected": "RC05"
+  },
+  {
+    "short_description": "Please delete a desktop we no longer use",
+    "description": "The project has ended, please remove the machine and stop the charges.",
+    "expected": "RC12"
+  },
+  {
+    "short_description": "How do I set up a second monitor?",
+    "description": "I would like to know how to use two screens with the workspace client.",
+    "expected": "RC13"
+  },
+  {
+    "short_description": "Coffee machine on the third floor is leaking",
+    "description": "There is water all over the kitchen counter.",
+    "expected": null
+  },
+  {
+    "short_description": "Question about my parental leave balance",
+    "description": "Can HR tell me how many days of leave I have left this year?",
+    "expected": null
+  }
+]
