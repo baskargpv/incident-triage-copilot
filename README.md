@@ -2,6 +2,8 @@
 
 A personal portfolio prototype on **synthetic ITSM data**. It is not a production system and contains no employer data.
 
+**Live demo:** https://incident-triage-copilot.streamlit.app
+
 ![Demo: root causes, deflection estimate and triage](docs/demo.gif)
 
 ## Problem
@@ -59,7 +61,7 @@ ruff check . && pytest -q
 See the [data card](docs/schema.md).
 
 ## Deploy on Streamlit Community Cloud
-Create an app from the repository with main file `app/Home.py` and Python 3.11. `requirements.txt` installs a CPU build of PyTorch. To use MiniLM there, add `ITC_ALLOW_DOWNLOAD = "1"` in the app's secrets. This deployment path has not been tested yet.
+Create an app from the repository with main file `app/Home.py` and Python 3.11. `requirements.txt` installs a CPU build of PyTorch. To use MiniLM there, add `ITC_ALLOW_DOWNLOAD = "1"` in the app's secrets. The live demo was deployed this way.
 
 ## Clustering results (synthetic data, seed 42)
 KMeans with 15 clusters, scored against the hidden root cause with adjusted Rand index (ARI, 0 is chance, 1 is exact) and purity. 7,519 tickets.
